@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "natural_request": "I need to modify the system name with code 1 to 'MyMainSystem' ",
+    "correct_code": {
+      "instruction": "To edit a object it must be loaded ",
+      "code": "LOAD_STUDY \n FIND_BY_CODE System 1 \n NAME MyMainSystem \n ADD System \n SAVE_STUDY" },
+    "incorrect_code": {
+      "error": "The System should not be created again",
+      "code": "LOAD_STUDY \n CREATE Systrem \n CODE 1 \n NAME MyMainSystem n ADD System \n SAVE_STUDY"
+    }
+  }
+]
